@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Agung Darmawan</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-portfolio">
+
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <nav id="navbar-portfolio" class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">Agung Darmawan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Tentang Saya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#keahlian">Keahlian</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portofolio">Portofolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontak">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+    <div id="particles-js"></div>
+    
+    <div class="container text-center hero-content">
+        
+        <img src="Agungdarmawan_22101152600041.png" alt="Foto Agung Darmawan" 
+             class="hero-photo img-fluid rounded-circle mb-4 shadow-lg" 
+             data-aos="zoom-in" data-aos-delay="100">
+        
+        <div data-aos="fade-up" data-aos-delay="300">
+            <h1 class="display-4">Halo, Saya Agung Darmawan</h1>
+            <h2 class="mb-4">Saya seorang <span id="typed-text"></span></h2>
+
+            <p class="lead mb-5 mx-auto" style="max-width: 650px;">
+                Lulusan D3 Manajemen Informatika (IPK 3.52) yang menawarkan profil hibrida unik untuk menjembatani kebutuhan teknis dan strategi bisnis.
+            </p>
+        </div>
+
+        <div class="container" style="max-width: 900px;"> <div class="row text-start g-4">
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="pillar-box">
+                        <i class="fas fa-laptop-code fa-2x mb-3"></i>
+                        <h5 class="pillar-title">Keahlian Teknis</h5>
+                        <p class="pillar-text">Mampu membangun solusi web & mobile full-stack (PHP/MySQL) dari nol.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="pillar-box">
+                        <i class="fas fa-sitemap fa-2x mb-3"></i>
+                        <h5 class="pillar-title">Kemampuan Manajerial</h5>
+                        <p class="pillar-text">Terlatih memimpin tim, proyek (Ketua KPPS), dan mengelola operasional bisnis.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="pillar-box">
+                        <i class="fas fa-shield-alt fa-2x mb-3"></i>
+                        <h5 class="pillar-title">Integritas Finansial</h5>
+                        <p class="pillar-text">Teruji dalam mengelola keuangan (rekonsiliasi harian) dengan integritas tinggi.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="mt-5 pt-4" data-aos="fade-up" data-aos-delay="700">
+             <a href="#portofolio" class="btn btn-primary btn-lg shadow-lg">Lihat Portofolio Saya</a>
+        </div>
+
+    </div>
+</section>
+
+    <main>
+        <section id="keahlian" class="py-5">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Keahlian Mendalam Saya</h2>
+        <div class="row g-5">
+            
+            <div class="col-lg-6" data-aos="fade-right">
+                <h3 class="mb-4 text-center"><i class="fas fa-cogs me-2"></i>Hard Skills (Keahlian Teknis)</h3>
+                
+                <div class="accordion accordion-flush" id="accordionHardSkills" data-bs-theme="dark">
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hs-1">
+                                PHP (Native) & MySQL
+                                <span class="skill-percentage">90%</span>
+                            </button>
+                        </h2>
+                        <div id="hs-1" class="accordion-collapse collapse" data-bs-parent="#accordionHardSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Ini adalah keahlian teknis utama saya. Saya tidak hanya "memahami", tetapi telah terbukti mampu merancang dan membangun aplikasi full-stack yang kompleks dari awal (secara native) tanpa framework.</p>
+                                <strong class="skill-subtitle">Keunggulan:</strong>
+                                <p>Saya adalah problem solver mandiri. Kemampuan ini terbukti melalui Proyek TA (Sistem Manajemen Gym) yang memiliki logika bisnis rumit seperti notifikasi otomatis, auto-deactivation akun, dan pelaporan keuangan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hs-2">
+                                Pengembangan Aplikasi Mobile (Dasar)
+                                <span class="skill-percentage">75%</span>
+                            </button>
+                        </h2>
+                        <div id="hs-2" class="accordion-collapse collapse" data-bs-parent="#accordionHardSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Kemampuan saya tidak terbatas pada web. Saya memiliki pengalaman praktis dalam menganalisis kebutuhan bisnis dan menerjemahkannya ke dalam platform mobile.</p>
+                                <strong class="skill-subtitle">Keunggulan:</strong>
+                                <p>Saya adaptif dan siap ditempatkan di berbagai proyek digital. Bukti nyatanya adalah proyek magang di 31 Barbershop, di mana saya berhasil membangun aplikasi fungsional untuk booking dan manajemen payroll (komisi).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hs-3">
+                                Administrasi Database & Jaringan
+                                <span class="skill-percentage">85%</span>
+                            </button>
+                        </h2>
+                        <div id="hs-3" class="accordion-collapse collapse" data-bs-parent="#accordionHardSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Sebagai lulusan Manajemen Informatika, saya memiliki pemahaman kuat tentang infrastruktur yang menopang aplikasi. Saya tidak hanya bisa menggunakan database, tapi juga mengerti cara merancang, mengelola, dan mengamankannya.</p>
+                                <strong class="skill-subtitle">Keunggulan:</strong>
+                                <p>Saya adalah kandidat ideal untuk peran IT Support, Network/System Administrator, atau Database Administrator (DBA) junior. Saya paham gambaran besarnya.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hs-4">
+                                Microsoft Office (Bersertifikat)
+                                <span class="skill-percentage">95%</span>
+                            </button>
+                        </h2>
+                        <div id="hs-4" class="accordion-collapse collapse" data-bs-parent="#accordionHardSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Ini bukan sekadar klaim "bisa Office". Keahlian saya telah tervalidasi secara resmi melalui sertifikasi Microsoft Office Specialist dari Koding Pro. Saya mahir mengolah data, membuat laporan, dan materi presentasi profesional.</p>
+                                <strong class="skill-subtitle">Keunggulan:</strong>
+                                <p>Saya adalah kandidat "siap pakai" untuk peran Staf Admin, Operasional, atau Keuangan yang sangat bergantung pada akurasi data di Excel dan pelaporan profesional.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="col-lg-6" data-aos="fade-left">
+                <h3 class="mb-4 text-center"><i class="fas fa-users me-2"></i>Soft Skills (Manajerial & Karakter)</h3>
+                
+                <div class="accordion accordion-flush" id="accordionSoftSkills" data-bs-theme="dark">
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss-1">
+                                Kepemimpinan & Manajemen Tim
+                            </button>
+                        </h2>
+                        <div id="ss-1" class="accordion-collapse collapse" data-bs-parent="#accordionSoftSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Saya terbukti mampu memimpin tim di bawah tekanan dan dalam situasi yang sangat terstruktur.</p>
+                                <strong class="skill-subtitle">Bukti Nyata :</strong>
+                                <p>Saya dipercaya menjabat sebagai Ketua KPPS Pemilu 2024. Ini adalah bukti kemampuan saya dalam memimpin tim, memastikan kepatuhan terhadap regulasi ketat, dan mengelola proses krusial dengan sukses. Ini juga didukung oleh pengalaman Ketua Remaja (2021-2024).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss-2">
+                                Integritas & Kejujuran
+                            </button>
+                        </h2>
+                        <div id="ss-2" class="accordion-collapse collapse" data-bs-parent="#accordionSoftSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Ini adalah nilai jual saya yang paling mahal, terutama untuk target industri perbankan dan keuangan.</p>
+                                <strong class="skill-subtitle">Bukti Nyata :</strong>
+                                <p>Saya dipercaya penuh untuk mengelola operasional dan keuangan harian SRC GUS, termasuk melakukan rekonsiliasi keuangan. Selain itu, peran saya sebagai Ketua KPPS adalah pekerjaan yang menuntut integritas absolut.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss-3">
+                                Manajemen Proyek & Operasional
+                            </button>
+                        </h2>
+                        <div id="ss-3" class="accordion-collapse collapse" data-bs-parent="#accordionSoftSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Saya adalah seorang eksekutor (pelaksana) yang ulung, mampu mengelola sesuatu dari perencanaan hingga pelaporan.</p>
+                                <strong class="skill-subtitle">Bukti Nyata :</strong>
+                                <p>Saya mengelola program besar Pemko Padang 'Pesantren Ramadhan' di tingkat RW (anggaran, logistik, koordinasi). Ditambah lagi, saya mengelola operasional harian SRC GUS (stok, logistik).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss-4">
+                                Problem Solving & Analitis
+                            </button>
+                        </h2>
+                        <div id="ss-4" class="accordion-collapse collapse" data-bs-parent="#accordionSoftSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Latar belakang teknis saya adalah bukti kemampuan analitis saya. Saya tidak hanya coding, saya menganalisis masalah bisnis dan menciptakan solusinya.</p>
+                                <strong class="skill-subtitle">Bukti Nyata :</strong>
+                                <p>Proyek TA Gym dan Magang Barbershop adalah hasil dari kemampuan saya menganalisis sistem manual yang tidak efisien dan merancang solusi digital yang efektif.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="500">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ss-5">
+                                Wawasan Bisnis & Finansial
+                            </button>
+                        </h2>
+                        <div id="ss-5" class="accordion-collapse collapse" data-bs-parent="#accordionSoftSkills">
+                            <div class="accordion-body">
+                                <strong class="skill-subtitle">Penjabaran:</strong>
+                                <p>Ini adalah keunggulan langka saya. Saya "nyambung" ketika berbicara tentang bisnis dan keuangan.</p>
+                                <strong class="skill-subtitle">Bukti Nyata :</strong>
+                                <p>Saya adalah seorang investor saham aktif, yang berarti saya memahami terminologi dan industri jasa keuangan. Selain itu, saya terbiasa dengan pelaporan keuangan dan rekonsiliasi dari pengalaman di SRC GUS.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <section id="portofolio" class="py-5 bg-dark-subtle">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Portofolio Proyek Teknis</h2>
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-md-6 col-lg-6" data-aos="zoom-in">
+                <div class="card portfolio-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Web Booking & Analisis Bisnis PIAI Futsal</h5>
+                        <p class="card-text">Sistem booking online dengan dasbor admin untuk melacak pendapatan bulanan dan menganalisis data pemesanan guna optimasi harga sewa.</p>
+                        <span class="badge text-bg-primary me-1">PHP</span>
+                        <span class="badge text-bg-primary me-1">MySQL</span>
+                        <span class="badge text-bg-primary me-1">Analisis Data</span>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="https://github.com/agungdarmawan07/proyek-futsal-piai" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">Kode (GitHub)</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="100">
+                <div class="card portfolio-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Website Pendaftaran TK Aisyiyah Kuraitaji</h5>
+                        <p class="card-text">Mendigitalkan proses pendaftaran manual (hardcopy) menjadi sistem online (softcopy) untuk mempermudah admin mencari dan mengelola data siswa.</p>
+                        <span class="badge text-bg-primary me-1">PHP</span>
+                        <span class="badge text-bg-primary me-1">MySQL</span>
+                        <span class="badge text-bg-primary me-1">Digitalisasi</span>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="https://github.com/agungdarmawan07/tk_aisyiyah_kuraitaji" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">Kode (GitHub)</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card portfolio-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Sistem Manajemen Gym (Tugas Akhir)</h5>
+                        <p class="card-text">Membangun sistem web full-stack (PHP/MySQL) untuk mengelola member, pembayaran, dan pelaporan keuangan, termasuk fitur notifikasi dan auto-deactivation.</p>
+                        <span class="badge text-bg-primary me-1">PHP</span>
+                        <span class="badge text-bg-primary me-1">MySQL</span>
+                        <span class="badge text-bg-primary me-1">Digitalisasi</span>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="https://github.com/agungdarmawan07/proyek-hardcore-fitnes" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">Kode (GitHub)</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-6" data-aos="zoom-in" data-aos-delay="300">
+                <div class="card portfolio-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Aplikasi Manajemen Barbershop (Magang)</h5>
+                        <p class="card-text">Merancang aplikasi mobile untuk booking, manajemen produk, dan fitur dasbor keuangan untuk menghitung komisi/payroll pekerja secara otomatis.</p>
+                        <span class="badge text-bg-primary me-1">Mobile (Android)</span>
+                        <span class="badge text-bg-primary me-1">PHP</span>
+                        <span class="badge text-bg-primary me-1">MySQL</span>
+                    </div>
+                    <div class="card-footer text-center">
+                        <a href="https://github.com/agungdarmawan07/31barbeshop" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener noreferrer">Kode (GitHub)</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section id="resume" class="py-5">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Resume Perjalanan Saya</h2>
+                <div class="row g-5">
+                    <div class="col-lg-6">
+                        <h3 class="resume-title" data-aos="fade-up"><i class="fas fa-briefcase me-2"></i>Pengalaman</h3>
+                            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                                <h4>Pengelola Operasional</h4>
+                                <h5>2020 - 2025</h5>
+                                <p><em>SRC GUS, Padang</em></p>
+                                <ul>
+                                    <li>Mengelola operasional harian, inventaris, dan proses pengadaan.</li>
+                                    <li>Melakukan rekonsiliasi keuangan harian untuk memastikan akurasi data dan menjaga integritas aset.</li>
+                                </ul>
+                            </div>
+                            <div class="timeline">
+                            <div class="timeline-item" data-aos="fade-up">
+                                <h4>Ketua KPPS Pemilu 2024</h4>
+                                <h5>Jan 2024 - Feb 2024</h5>
+                                <p><em>Komisi Pemilihan Umum (KPU)</em></p>
+                                <ul>
+                                    <li>Memimpin tim penyelenggara di TPS, memastikan proses pemungutan dan penghitungan suara berjalan lancar, tertib, dan berintegritas.</li>
+                                </ul>
+                            </div>
+                             <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                                <h4>Ketua Remaja RW 03</h4>
+                                <h5>2021 - 2024</h5>
+                                <p><em>Organisasi Kemasyarakatan, Padang</em></p>
+                                <ul>
+                                    <li>Memimpin implementasi program 'Pesantren Ramadhan' dari Pemko Padang.</li>
+                                    <li>Mengelola seluruh siklus acara (anggaran, eksekusi, pelaporan) dan berhasil meningkatkan partisipasi warga 30%.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <h3 class="resume-title" data-aos="fade-up"><i class="fas fa-graduation-cap me-2"></i>Pendidikan & Sertifikasi</h3>
+                        <div class="timeline">
+                            <<div class="timeline-item" data-aos="fade-up">
+    <h4>D3 Manajemen Informatika</h4>
+    <h5>2022 - 2025</h5>
+    <p><em>Universitas Putra Indonesia "YPTK" Padang</em></p>
+    <p>Meraih IPK 3.52 / 4.00. Fokus pada pengembangan sistem (PHP/MySQL) dan administrasi database.</p>
+    
+    <ul class="list-unstyled certification-list" style="margin-top: 15px; border-top: 1px solid #333;">
+        <li>
+            <span>
+                <i class="fas fa-file-alt"></i>
+                <b>Transkrip Nilai</b> 
+            </span>
+            <a href="transkrip-agung-upi.pdf" class="btn btn-outline-light btn-sm btn-view-doc" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-eye me-1"></i> Lihat Dokumen
+            </a>
+        </li>
+        <li>
+            <span>
+                <i class="fas fa-file-alt"></i>
+                <b>Ijazah</b> 
+            </span>
+            <a href="ijazah-agung-upi.pdf" class="btn btn-outline-light btn-sm btn-view-doc" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-eye me-1"></i> Lihat Dokumen
+            </a>
+        </li>
+    </ul>
+</div>
+                            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+    <h4>Sertifikasi Relevan</h4>
+    <h5>2023 - 2025</h5>
+    <p><em>Berbagai Lembaga Penerbit (Klik untuk verifikasi)</em></p>
+    
+    <ul class_name="list-unstyled certification-list">
+        <li>
+            <span>
+                <i class="fas fa-language"></i>
+                <b>English Proficiency Test (TOEFL)</b> - Skor: 563
+            </span>
+            <a href="sertifikat_compressed.pdf  " class="btn btn-outline-light btn-sm btn-view-doc" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-eye me-1"></i> Lihat Dokumen
+            </a>
+        </li>
+        <li>
+            <span>
+                <i class="fas fa-file-excel"></i>
+                <b>Microsoft Office Specialist (MOS)</b> - Koding Pro
+            </span>
+            <a href="pelatihan.pdf" class="btn btn-outline-light btn-sm btn-view-doc" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-eye me-1"></i> Lihat Dokumen
+            </a>
+        </li>
+        <li>
+            <span>
+                <i class="fas fa-award"></i>
+                <b>Piagam Penghargaan KPPS</b> - KPU Sumbar
+            </span>
+            <a href="pemilu..pdf" class="btn btn-outline-light btn-sm btn-view-doc" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-eye me-1"></i> Lihat Dokumen
+            </a>
+        </li>
+    </ul>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="kontak" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-white" data-aos="fade-up">Hubungi Saya</h2>
+            <div class="row g-4">
+                
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="contact-info">
+                        <h4 class="text-white">Info Kontak</h4>
+                        <p>Jangan ragu untuk menghubungi saya jika Anda tertarik untuk berkolaborasi atau memiliki pertanyaan.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-map-marker-alt"></i> Padang, Sumatera Barat, Indonesia</li>
+                            <li><i class="fas fa-envelope"></i> <a href="mailto:drmwnagung0711@gmail.com">drmwnagung0711@gmail.com</a></li>
+                            <li><i class="fas fa-phone"></i> <a href="tel:+6281365741772">+62 813-6574-1772</a></li>
+                        </ul>
+                        <div class="social-links mt-4">
+                            <a href="https://www.linkedin.com/in/agung-darmawan-9424a324a" class="me-3" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
+                            <a href="https://github.com/agungdarmawan07" class="me-3" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+                            <a href="https://www.instagram.com/agung.drmwn07?igsh=MTFoeGdqN3A5ZGR0NQ%3D%3D&utm_source=qr" class="me-3" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d324.29623604465036!2d100.41769398016864!3d-0.9647710640389051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd4b91d9d94c689%3A0xd142b31b50512c15!2sKadai%20Uniang%20Gus!5e0!3m2!1sid!2sid!4v1762763393650!5m2!1sid!2sid" 
+                        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <div class="text-center text-white-50 mt-5 pt-4 border-top border-secondary">
+                © 2025 Agung Darmawan.
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
